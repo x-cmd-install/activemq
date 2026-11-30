@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,462 · **Forks**: 1,516 · **Open issues**: 163 · **Contributors**: 175
+- **Stars**: 2,462 · **Forks**: 1,516 · **Open issues**: 164 · **Contributors**: 175
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 2034 · **Open PRs**: 70 · **Closed issues**: 88 · **Open issues**: 75 · **Commits**: 12678
+- **Releases**: 24 · **Merged PRs**: 2034 · **Open PRs**: 70 · **Closed issues**: 88 · **Open issues**: 76 · **Commits**: 12678
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 85 | 32 | 3 | 9 | 31 |
-| last60d | 2026-09-30 | 3 | 168 | 54 | 6 | 28 | 74 |
-| 90d | 2026-08-31 | 5 | 261 | 63 | 12 | 36 | 107 |
-| last180d | 2026-06-02 | 14 | 612 | 68 | 34 | 53 | 227 |
-| 360d | 2025-12-04 | 24 | 987 | 70 | 88 | 75 | 518 |
-| last720d | 2024-12-09 | 24 | 1140 | 70 | 88 | 75 | 747 |
+| 30d | 2026-10-31 | 0 | 85 | 32 | 3 | 10 | 31 |
+| last60d | 2026-10-01 | 3 | 165 | 54 | 6 | 28 | 74 |
+| 90d | 2026-09-01 | 5 | 261 | 63 | 12 | 37 | 107 |
+| last180d | 2026-06-03 | 14 | 610 | 68 | 34 | 54 | 227 |
+| 360d | 2025-12-05 | 24 | 987 | 70 | 88 | 76 | 518 |
+| last720d | 2024-12-10 | 24 | 1136 | 70 | 88 | 76 | 743 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:07:47Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:14:45Z._
