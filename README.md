@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `activemq-5.19.12` (2026-10-22)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 2,462 · **Forks**: 1,516 · **Open issues**: 164 · **Contributors**: 175
+- **Stars**: 2,462 · **Forks**: 1,517 · **Open issues**: 164 · **Contributors**: 175
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 2034 · **Open PRs**: 70 · **Closed issues**: 88 · **Open issues**: 76 · **Commits**: 12678
+- **Releases**: 24 · **Merged PRs**: 2039 · **Open PRs**: 74 · **Closed issues**: 89 · **Open issues**: 75 · **Commits**: 12680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 85 | 32 | 3 | 10 | 31 |
-| last60d | 2026-10-01 | 3 | 165 | 54 | 6 | 28 | 74 |
-| 90d | 2026-09-01 | 5 | 261 | 63 | 12 | 37 | 107 |
-| last180d | 2026-06-03 | 14 | 610 | 68 | 34 | 54 | 227 |
-| 360d | 2025-12-05 | 24 | 987 | 70 | 88 | 76 | 518 |
-| last720d | 2024-12-10 | 24 | 1136 | 70 | 88 | 76 | 743 |
+| 30d | 2026-11-01 | 0 | 89 | 37 | 3 | 10 | 33 |
+| last60d | 2026-10-02 | 3 | 170 | 58 | 6 | 28 | 76 |
+| 90d | 2026-09-02 | 5 | 262 | 68 | 12 | 37 | 109 |
+| last180d | 2026-06-04 | 14 | 611 | 72 | 35 | 53 | 229 |
+| 360d | 2025-12-06 | 24 | 992 | 74 | 89 | 75 | 520 |
+| last720d | 2024-12-11 | 24 | 1141 | 74 | 89 | 75 | 740 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:14:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:51:20Z._
