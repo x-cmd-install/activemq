@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: activemq
+  visiblename: activemq
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: 'Apache ActiveMQ: powerful open source messaging server'
 - repo: freebsd
   srcname: net/activemq
   binname: activemq
@@ -10,13 +17,6 @@
     - vvd@freebsd.org
   categories:
     - net
-- repo: homebrew
-  srcname: activemq
-  visiblename: activemq
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: 'Apache ActiveMQ: powerful open source messaging server'
 - repo: scoop
   subrepo: extras
   binname: activemq
@@ -45,6 +45,23 @@
   summary: message broker software
   licenses:
     - Apache License 2.0
+- repo: parrot
+  subrepo: parrot/main
+  srcname: activemq
+  binnames:
+    - libactivemq-java
+    - activemq
+  visiblename: activemq
+  version: 5.17.6
+  origversion: 5.17.6+dfsg-2
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - drazzib@debian.org
+    - eamanu@debian.org
+  categories:
+    - java
+  vulnerable: true
 - repo: aur
   srcname: activemq
   binname: activemq
@@ -67,22 +84,6 @@
   summary: Apache ActiveMQ is a messaging and integration server. This package installs ActiveMQ as a windows service.
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: activemq
-  binnames:
-    - libactivemq-java
-    - activemq
-  visiblename: activemq
-  version: 5.16.1
-  origversion: 5.16.1-1+deb11u2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: debian_11
   subrepo: bullseye/main
   srcname: activemq
   binnames:
@@ -91,6 +92,22 @@
   visiblename: activemq
   version: 5.16.1
   origversion: 5.16.1-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - drazzib@debian.org
+  categories:
+    - java
+  vulnerable: true
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: activemq
+  binnames:
+    - libactivemq-java
+    - activemq
+  visiblename: activemq
+  version: 5.16.1
+  origversion: 5.16.1-1+deb11u2
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -127,6 +144,23 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - drazzib@debian.org
+  categories:
+    - java
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: activemq
+  binnames:
+    - libactivemq-java
+    - activemq
+  visiblename: activemq
+  version: 5.17.6
+  origversion: 5.17.6+dfsg-2
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - drazzib@debian.org
+    - eamanu@debian.org
   categories:
     - java
   vulnerable: true
@@ -298,22 +332,6 @@
     - Apache-2.0
   vulnerable: true
 - repo: pardus_21
-  subrepo: updates/main
-  srcname: activemq
-  binnames:
-    - libactivemq-java
-    - activemq
-  visiblename: activemq
-  version: 5.16.1
-  origversion: 5.16.1-1+deb11u2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: pardus_21
   subrepo: main
   srcname: activemq
   binnames:
@@ -329,37 +347,19 @@
   categories:
     - java
   vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
+- repo: pardus_21
+  subrepo: updates/main
   srcname: activemq
   binnames:
     - libactivemq-java
     - activemq
   visiblename: activemq
-  version: 5.17.6
-  origversion: 5.17.6+dfsg-2
+  version: 5.16.1
+  origversion: 5.16.1-1+deb11u2
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - drazzib@debian.org
-    - eamanu@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: activemq
-  binnames:
-    - libactivemq-java
-    - activemq
-  visiblename: activemq
-  version: 5.17.6
-  origversion: 5.17.6+dfsg-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-    - eamanu@debian.org
   categories:
     - java
   vulnerable: true
@@ -413,23 +413,6 @@
     - java
   vulnerable: true
 - repo: raspbian_stable
-  subrepo: main
-  srcname: activemq
-  binnames:
-    - libactivemq-java
-    - activemq
-  visiblename: activemq
-  version: 5.17.6
-  origversion: 5.17.6+dfsg-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-    - eamanu@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: raspbian_testing
   subrepo: main
   srcname: activemq
   binnames:
@@ -509,22 +492,6 @@
     - universe/java
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: activemq
-  binnames:
-    - libactivemq-java
-    - activemq
-  visiblename: activemq
-  version: 5.15.3
-  origversion: 5.15.3-2
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-  categories:
-    - universe/java
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic-updates/universe
   srcname: activemq
   binnames:
@@ -534,6 +501,22 @@
   version: 5.15.8
   origversion: 5.15.8-2~18.04
   status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - drazzib@debian.org
+  categories:
+    - universe/java
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: activemq
+  binnames:
+    - libactivemq-java
+    - activemq
+  visiblename: activemq
+  version: 5.15.3
+  origversion: 5.15.3-2
+  status: legacy
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - drazzib@debian.org
@@ -557,22 +540,6 @@
     - universe/java
   vulnerable: true
 - repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: activemq
-  binnames:
-    - libactivemq-java
-    - activemq
-  visiblename: activemq
-  version: 5.16.1
-  origversion: 5.16.1-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-  categories:
-    - universe/java
-  vulnerable: true
-- repo: ubuntu_22_04
   subrepo: jammy-updates/universe
   srcname: activemq
   binnames:
@@ -584,6 +551,22 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - drazzib@debian.org
+  categories:
+    - universe/java
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: activemq
+  binnames:
+    - libactivemq-java
+    - activemq
+  visiblename: activemq
+  version: 5.16.1
+  origversion: 5.16.1-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
     - drazzib@debian.org
   categories:
     - universe/java
