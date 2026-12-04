@@ -14,11 +14,11 @@ x install activemq
 
 ## Code insight
 
-Total: **526,534** lines of code across **5121** files in the top 5 languages.
+Total: **526,538** lines of code across **5121** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 466,557 | 165,276 | 113,396 | 4598 |
+| Java | 466,561 | 165,276 | 113,396 | 4598 |
 | JavaScript | 26,733 | 2,509 | 3,389 | 38 |
 | Xml | 22,856 | 8,796 | 2,710 | 382 |
 | Css | 2,432 | 293 | 264 | 17 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `activemq-5.19.12` (2026-10-22)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-03
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 2,463 · **Forks**: 1,517 · **Open issues**: 165 · **Contributors**: 175
+- **Stars**: 2,464 · **Forks**: 1,516 · **Open issues**: 165 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 2039 · **Open PRs**: 74 · **Closed issues**: 90 · **Open issues**: 75 · **Commits**: 12680
+- **Releases**: 24 · **Merged PRs**: 2060 · **Open PRs**: 70 · **Closed issues**: 94 · **Open issues**: 71 · **Commits**: 12690
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 88 | 36 | 4 | 10 | 33 |
-| last60d | 2026-10-03 | 3 | 170 | 58 | 7 | 28 | 76 |
-| 90d | 2026-09-03 | 4 | 257 | 68 | 12 | 36 | 109 |
-| last180d | 2026-06-05 | 14 | 605 | 72 | 36 | 53 | 229 |
-| 360d | 2025-12-07 | 24 | 992 | 74 | 90 | 75 | 520 |
-| last720d | 2024-12-12 | 24 | 1141 | 74 | 90 | 75 | 739 |
+| 30d | 2026-11-04 | 0 | 100 | 31 | 4 | 5 | 43 |
+| last60d | 2026-10-05 | 3 | 190 | 50 | 7 | 28 | 86 |
+| 90d | 2026-09-05 | 4 | 274 | 64 | 13 | 34 | 119 |
+| last180d | 2026-06-07 | 14 | 625 | 68 | 39 | 50 | 239 |
+| 360d | 2025-12-09 | 24 | 1012 | 70 | 94 | 71 | 530 |
+| last720d | 2024-12-14 | 24 | 1162 | 70 | 94 | 71 | 744 |
 
 ## Release assets
 
@@ -81,7 +81,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **46** distros on [repology.org](https://repology.org/project/activemq). **5** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+Reported by **47** distros on [repology.org](https://repology.org/project/activemq). **5** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -101,4 +101,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:23:03Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:41:03Z._
