@@ -14,11 +14,11 @@ x install activemq
 
 ## 代码洞察
 
-合计: **526,538** 行代码（覆盖前 5 种语言、共 **5121** 个文件）。
+合计: **526,603** 行代码（覆盖前 5 种语言、共 **5122** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 466,561 | 165,276 | 113,396 | 4598 |
+| Java | 466,626 | 165,300 | 113,406 | 4599 |
 | JavaScript | 26,733 | 2,509 | 3,389 | 38 |
 | Xml | 22,856 | 8,796 | 2,710 | 382 |
 | Css | 2,432 | 293 | 264 | 17 |
@@ -43,27 +43,27 @@ x install activemq
 ## 发布
 
 - **最新版本**: `activemq-5.19.12` (2026-10-22)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 2,464 · **Fork**: 1,516 · **开放 issue**: 165 · **贡献者**: 176
+- **Star**: 2,464 · **Fork**: 1,518 · **开放 issue**: 168 · **贡献者**: 177
 
 ## 累计统计
 
-- **发布数**: 24 · **已合并 PR**: 2060 · **开放 PR**: 70 · **已关闭 issue**: 94 · **开放 issue**: 71 · **提交数**: 12690
+- **发布数**: 24 · **已合并 PR**: 2062 · **开放 PR**: 73 · **已关闭 issue**: 95 · **开放 issue**: 73 · **提交数**: 12691
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 100 | 31 | 4 | 5 | 43 |
-| last60d | 2026-10-05 | 3 | 190 | 50 | 7 | 28 | 86 |
-| 90d | 2026-09-05 | 4 | 274 | 64 | 13 | 34 | 119 |
-| last180d | 2026-06-07 | 14 | 625 | 68 | 39 | 50 | 239 |
-| 360d | 2025-12-09 | 24 | 1012 | 70 | 94 | 71 | 530 |
-| last720d | 2024-12-14 | 24 | 1162 | 70 | 94 | 71 | 744 |
+| 30d | 2026-11-05 | 0 | 99 | 32 | 4 | 7 | 44 |
+| last60d | 2026-10-06 | 3 | 192 | 54 | 8 | 30 | 87 |
+| 90d | 2026-09-06 | 4 | 276 | 68 | 14 | 36 | 120 |
+| last180d | 2026-06-08 | 14 | 611 | 72 | 40 | 52 | 240 |
+| 360d | 2025-12-10 | 24 | 1013 | 73 | 95 | 73 | 531 |
+| last720d | 2024-12-15 | 24 | 1164 | 73 | 95 | 73 | 745 |
 
 ## Release 资产
 
@@ -79,19 +79,6 @@ x install activemq
 | [apache-activemq-6.4.0-bin.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.asc) | 870 B | `other` |
 | [apache-activemq-6.4.0-bin.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.sha512) | 160 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/activemq) 上共有 **47** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**41** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.17.6` | ⚠️ outdated |
-| Debian 13 | `5.17.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.17.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.17.6` | ⚠️ outdated |
-| Homebrew | `6.4.0` | ✅ latest |
-| Nix unstable | `6.2.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 activemq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `activemq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +88,4 @@ activemq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:41:05Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:26:19Z._
