@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `activemq-5.19.12` (2026-10-22)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 2,463 · **Forks**: 1,518 · **Open issues**: 173 · **Contributors**: 177
+- **Stars**: 2,463 · **Forks**: 1,519 · **Open issues**: 173 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 2069 · **Open PRs**: 79 · **Closed issues**: 98 · **Open issues**: 75 · **Commits**: 12695
+- **Releases**: 24 · **Merged PRs**: 2075 · **Open PRs**: 86 · **Closed issues**: 98 · **Open issues**: 75 · **Commits**: 12697
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 77 | 32 | 6 | 9 | 34 |
-| last60d | 2026-10-11 | 3 | 196 | 60 | 11 | 31 | 87 |
-| 90d | 2026-09-11 | 4 | 253 | 73 | 15 | 37 | 115 |
-| last180d | 2026-06-13 | 14 | 607 | 78 | 42 | 54 | 237 |
-| 360d | 2025-12-15 | 24 | 1019 | 79 | 98 | 75 | 525 |
-| last720d | 2024-12-20 | 24 | 1170 | 79 | 98 | 75 | 746 |
+| 30d | 2026-11-11 | 0 | 71 | 39 | 6 | 8 | 36 |
+| last60d | 2026-10-12 | 3 | 202 | 65 | 11 | 28 | 89 |
+| 90d | 2026-09-12 | 4 | 259 | 80 | 15 | 37 | 117 |
+| last180d | 2026-06-14 | 14 | 612 | 85 | 42 | 54 | 239 |
+| 360d | 2025-12-16 | 24 | 1024 | 86 | 98 | 75 | 527 |
+| last720d | 2024-12-21 | 24 | 1176 | 86 | 98 | 75 | 748 |
 
 ## Release assets
 
@@ -79,19 +79,6 @@ Lowest-scoring checks:
 | [apache-activemq-6.4.0-bin.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.asc) | 870 B | `other` |
 | [apache-activemq-6.4.0-bin.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.sha512) | 160 B | `other` |
 
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/activemq). **5** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.17.6` | ⚠️ outdated |
-| Debian 13 | `5.17.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.17.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.17.6` | ⚠️ outdated |
-| Homebrew | `6.4.0` | ✅ latest |
-| Nix unstable | `6.2.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `activemq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +88,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:17:16Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:52:13Z._
