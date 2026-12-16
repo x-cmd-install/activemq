@@ -14,11 +14,11 @@ x install activemq
 
 ## Code insight
 
-Total: **532,667** lines of code across **5158** files in the top 5 languages.
+Total: **533,142** lines of code across **5162** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 472,511 | 166,512 | 114,266 | 4632 |
+| Java | 472,986 | 166,594 | 114,340 | 4636 |
 | JavaScript | 26,733 | 2,509 | 3,389 | 38 |
 | Xml | 23,035 | 8,915 | 2,736 | 385 |
 | Css | 2,432 | 293 | 264 | 17 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `activemq-5.19.12` (2026-10-22)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 2,462 · **Forks**: 1,559 · **Open issues**: 175 · **Contributors**: 177
+- **Stars**: 2,462 · **Forks**: 1,565 · **Open issues**: 176 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 2134 · **Open PRs**: 78 · **Closed issues**: 98 · **Open issues**: 77 · **Commits**: 12731
+- **Releases**: 24 · **Merged PRs**: 2139 · **Open PRs**: 85 · **Closed issues**: 98 · **Open issues**: 78 · **Commits**: 12734
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 113 | 30 | 5 | 10 | 64 |
-| last60d | 2026-10-16 | 3 | 237 | 57 | 10 | 25 | 103 |
-| 90d | 2026-09-16 | 4 | 304 | 70 | 14 | 39 | 145 |
-| last180d | 2026-06-18 | 14 | 657 | 77 | 42 | 55 | 268 |
-| 360d | 2025-12-20 | 24 | 1078 | 78 | 98 | 77 | 559 |
-| last720d | 2024-12-25 | 24 | 1235 | 78 | 98 | 77 | 782 |
+| 30d | 2026-11-16 | 0 | 115 | 36 | 5 | 11 | 68 |
+| last60d | 2026-10-17 | 3 | 233 | 64 | 10 | 26 | 107 |
+| 90d | 2026-09-17 | 4 | 307 | 77 | 14 | 40 | 149 |
+| last180d | 2026-06-19 | 14 | 661 | 84 | 42 | 56 | 272 |
+| 360d | 2025-12-21 | 24 | 1083 | 85 | 98 | 78 | 563 |
+| last720d | 2024-12-26 | 24 | 1240 | 85 | 98 | 78 | 785 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:24:13Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:45:51Z._
