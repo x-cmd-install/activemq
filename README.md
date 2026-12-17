@@ -14,13 +14,13 @@ x install activemq
 
 ## Code insight
 
-Total: **533,142** lines of code across **5162** files in the top 5 languages.
+Total: **535,226** lines of code across **5172** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 472,986 | 166,594 | 114,340 | 4636 |
+| Java | 475,011 | 167,069 | 114,660 | 4646 |
 | JavaScript | 26,733 | 2,509 | 3,389 | 38 |
-| Xml | 23,035 | 8,915 | 2,736 | 385 |
+| Xml | 23,040 | 8,915 | 2,736 | 385 |
 | Css | 2,432 | 293 | 264 | 17 |
 | Html | 1,886 | 1,399 | 336 | 86 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,462 · **Forks**: 1,565 · **Open issues**: 176 · **Contributors**: 177
+- **Stars**: 2,462 · **Forks**: 1,594 · **Open issues**: 176 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 2139 · **Open PRs**: 85 · **Closed issues**: 98 · **Open issues**: 78 · **Commits**: 12734
+- **Releases**: 24 · **Merged PRs**: 2152 · **Open PRs**: 95 · **Closed issues**: 98 · **Open issues**: 78 · **Commits**: 12744
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 115 | 36 | 5 | 11 | 68 |
-| last60d | 2026-10-17 | 3 | 233 | 64 | 10 | 26 | 107 |
-| 90d | 2026-09-17 | 4 | 307 | 77 | 14 | 40 | 149 |
-| last180d | 2026-06-19 | 14 | 661 | 84 | 42 | 56 | 272 |
-| 360d | 2025-12-21 | 24 | 1083 | 85 | 98 | 78 | 563 |
-| last720d | 2024-12-26 | 24 | 1240 | 85 | 98 | 78 | 785 |
+| 30d | 2026-11-17 | 0 | 126 | 46 | 5 | 11 | 78 |
+| last60d | 2026-10-18 | 3 | 246 | 73 | 10 | 25 | 117 |
+| 90d | 2026-09-18 | 4 | 319 | 87 | 12 | 40 | 159 |
+| last180d | 2026-06-20 | 14 | 674 | 94 | 42 | 56 | 282 |
+| 360d | 2025-12-22 | 24 | 1096 | 95 | 98 | 78 | 573 |
+| last720d | 2024-12-27 | 24 | 1253 | 95 | 98 | 78 | 795 |
 
 ## Release assets
 
@@ -79,19 +79,6 @@ Lowest-scoring checks:
 | [apache-activemq-6.4.0-bin.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.asc) | 870 B | `other` |
 | [apache-activemq-6.4.0-bin.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.sha512) | 160 B | `other` |
 
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/activemq). **5** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.17.6` | ⚠️ outdated |
-| Debian 13 | `5.17.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.17.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.17.6` | ⚠️ outdated |
-| Homebrew | `6.4.0` | ✅ latest |
-| Nix unstable | `6.2.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `activemq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +88,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:45:51Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:49:06Z._
