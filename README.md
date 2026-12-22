@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,462 · **Forks**: 1,606 · **Open issues**: 176 · **Contributors**: 178
+- **Stars**: 2,463 · **Forks**: 1,606 · **Open issues**: 176 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 2215 · **Open PRs**: 74 · **Closed issues**: 99 · **Open issues**: 77 · **Commits**: 12764
+- **Releases**: 26 · **Merged PRs**: 2215 · **Open PRs**: 79 · **Closed issues**: 99 · **Open issues**: 77 · **Commits**: 12764
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 177 | 25 | 6 | 9 | 87 |
-| last60d | 2026-10-22 | 5 | 280 | 43 | 10 | 18 | 129 |
-| 90d | 2026-09-22 | 6 | 368 | 60 | 12 | 36 | 173 |
-| last180d | 2026-06-24 | 16 | 715 | 72 | 40 | 54 | 297 |
-| 360d | 2025-12-26 | 26 | 1159 | 74 | 99 | 77 | 596 |
-| last720d | 2024-12-31 | 26 | 1316 | 74 | 99 | 77 | 815 |
+| 30d | 2026-11-22 | 2 | 177 | 28 | 6 | 8 | 87 |
+| last60d | 2026-10-23 | 2 | 280 | 48 | 10 | 18 | 129 |
+| 90d | 2026-09-23 | 5 | 367 | 64 | 12 | 36 | 173 |
+| last180d | 2026-06-25 | 16 | 714 | 77 | 40 | 54 | 297 |
+| 360d | 2025-12-27 | 26 | 1159 | 79 | 99 | 77 | 596 |
+| last720d | 2025-01-01 | 26 | 1316 | 79 | 99 | 77 | 815 |
 
 ## Release assets
 
@@ -85,7 +85,7 @@ Reported by **47** distros on [repology.org](https://repology.org/project/active
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Debian unstable | `5.17.7` | ⚠️ outdated |
+| Debian unstable | `5.19.13` | ⚠️ outdated |
 | Debian 13 | `5.17.6` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `5.17.6` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `5.17.6` | ⚠️ outdated |
@@ -101,4 +101,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:29Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:30:57Z._
