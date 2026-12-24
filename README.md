@@ -14,11 +14,11 @@ x install activemq
 
 ## Code insight
 
-Total: **547,829** lines of code across **5210** files in the top 5 languages.
+Total: **547,848** lines of code across **5211** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 487,471 | 169,046 | 116,433 | 4681 |
+| Java | 487,490 | 169,062 | 116,438 | 4682 |
 | JavaScript | 26,733 | 2,509 | 3,389 | 38 |
 | Xml | 23,183 | 8,997 | 2,756 | 388 |
 | Css | 2,432 | 293 | 264 | 17 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,463 · **Forks**: 1,606 · **Open issues**: 176 · **Contributors**: 178
+- **Stars**: 2,464 · **Forks**: 1,607 · **Open issues**: 176 · **Contributors**: 181
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 2228 · **Open PRs**: 76 · **Closed issues**: 99 · **Open issues**: 77 · **Commits**: 12772
+- **Releases**: 26 · **Merged PRs**: 2235 · **Open PRs**: 73 · **Closed issues**: 101 · **Open issues**: 75 · **Commits**: 12778
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 183 | 25 | 6 | 8 | 95 |
-| last60d | 2026-10-24 | 2 | 293 | 45 | 9 | 18 | 137 |
-| 90d | 2026-09-24 | 5 | 378 | 61 | 12 | 36 | 181 |
-| last180d | 2026-06-26 | 14 | 727 | 74 | 40 | 54 | 305 |
-| 360d | 2025-12-28 | 26 | 1172 | 76 | 99 | 77 | 604 |
-| last720d | 2025-01-02 | 26 | 1329 | 76 | 99 | 77 | 823 |
+| 30d | 2026-11-24 | 2 | 187 | 25 | 6 | 8 | 103 |
+| last60d | 2026-10-25 | 2 | 298 | 44 | 9 | 18 | 145 |
+| 90d | 2026-09-25 | 5 | 382 | 58 | 14 | 34 | 189 |
+| last180d | 2026-06-27 | 14 | 734 | 71 | 42 | 52 | 313 |
+| 360d | 2025-12-29 | 26 | 1179 | 73 | 101 | 75 | 612 |
+| last720d | 2025-01-03 | 26 | 1336 | 73 | 101 | 75 | 829 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:51:43Z._
