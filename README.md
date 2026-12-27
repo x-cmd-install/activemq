@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `activemq-5.19.13` (2026-10-22)
-- **Last commit**: 2026-12-23
+- **Latest**: `activemq-5.19.13` (2026-12-20)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 9
 
 ## Popularity
@@ -52,32 +52,32 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 2235 · **Open PRs**: 75 · **Closed issues**: 101 · **Open issues**: 75 · **Commits**: 12778
+- **Releases**: 26 · **Merged PRs**: 2237 · **Open PRs**: 80 · **Closed issues**: 101 · **Open issues**: 75 · **Commits**: 12779
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 187 | 28 | 6 | 7 | 103 |
-| last60d | 2026-10-26 | 2 | 286 | 45 | 9 | 17 | 145 |
-| 90d | 2026-09-26 | 5 | 382 | 60 | 14 | 34 | 189 |
-| last180d | 2026-06-28 | 14 | 734 | 73 | 42 | 52 | 313 |
-| 360d | 2025-12-30 | 26 | 1179 | 75 | 101 | 75 | 612 |
-| last720d | 2025-01-04 | 26 | 1336 | 75 | 101 | 75 | 829 |
+| 30d | 2026-11-27 | 2 | 187 | 33 | 6 | 7 | 86 |
+| last60d | 2026-10-28 | 2 | 283 | 50 | 9 | 16 | 141 |
+| 90d | 2026-09-28 | 5 | 376 | 65 | 14 | 34 | 185 |
+| last180d | 2026-06-30 | 14 | 730 | 78 | 42 | 52 | 302 |
+| 360d | 2026-01-01 | 26 | 1181 | 80 | 101 | 75 | 609 |
+| last720d | 2025-01-06 | 26 | 1336 | 80 | 101 | 75 | 830 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [activemq-parent-6.4.0-source-release.zip](https://github.com/apache/activemq/releases/download/activemq-6.4.0/activemq-parent-6.4.0-source-release.zip) | 12.7 MiB | `other` |
-| [activemq-parent-6.4.0-source-release.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.0/activemq-parent-6.4.0-source-release.zip.asc) | 870 B | `other` |
-| [activemq-parent-6.4.0-source-release.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.0/activemq-parent-6.4.0-source-release.zip.sha512) | 171 B | `other` |
-| [apache-activemq-6.4.0-bin.tar.gz](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.tar.gz) | 55.5 MiB | `native/unknown` |
-| [apache-activemq-6.4.0-bin.tar.gz.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.tar.gz.asc) | 870 B | `other` |
-| [apache-activemq-6.4.0-bin.tar.gz.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.tar.gz.sha512) | 163 B | `other` |
-| [apache-activemq-6.4.0-bin.zip](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip) | 55.8 MiB | `other` |
-| [apache-activemq-6.4.0-bin.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.asc) | 870 B | `other` |
-| [apache-activemq-6.4.0-bin.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.0/apache-activemq-6.4.0-bin.zip.sha512) | 160 B | `other` |
+| [activemq-parent-6.4.1-source-release.zip](https://github.com/apache/activemq/releases/download/activemq-6.4.1/activemq-parent-6.4.1-source-release.zip) | 13.0 MiB | `other` |
+| [activemq-parent-6.4.1-source-release.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.1/activemq-parent-6.4.1-source-release.zip.asc) | 870 B | `other` |
+| [activemq-parent-6.4.1-source-release.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.1/activemq-parent-6.4.1-source-release.zip.sha512) | 171 B | `other` |
+| [apache-activemq-6.4.1-bin.tar.gz](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.tar.gz) | 55.8 MiB | `native/unknown` |
+| [apache-activemq-6.4.1-bin.tar.gz.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.tar.gz.asc) | 870 B | `other` |
+| [apache-activemq-6.4.1-bin.tar.gz.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.tar.gz.sha512) | 163 B | `other` |
+| [apache-activemq-6.4.1-bin.zip](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.zip) | 56.1 MiB | `other` |
+| [apache-activemq-6.4.1-bin.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.zip.asc) | 870 B | `other` |
+| [apache-activemq-6.4.1-bin.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.zip.sha512) | 160 B | `other` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for activemq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:42:17Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:45Z._
