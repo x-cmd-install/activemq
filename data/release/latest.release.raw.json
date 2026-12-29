@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 58547654,
       "digest": "sha256:0a4d73ee581f0abd75397cb0ba7e0d187025a3ddee19ae815eacaeb01fff4dfb",
-      "download_count": 22,
+      "download_count": 28,
       "created_at": "2026-12-20T06:08:47Z",
       "updated_at": "2026-12-20T06:08:57Z",
       "browser_download_url": "https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 58832861,
       "digest": "sha256:8d6bd3aac0cc61b6728003f6eab33e489bf4ca8cfa222f58788935e798385df3",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-20T06:08:57Z",
       "updated_at": "2026-12-20T06:09:01Z",
       "browser_download_url": "https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.zip"
