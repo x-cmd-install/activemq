@@ -52,18 +52,18 @@ x install activemq
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 2237 · **开放 PR**: 84 · **已关闭 issue**: 101 · **开放 issue**: 76 · **提交数**: 12779
+- **发布数**: 26 · **已合并 PR**: 2237 · **开放 PR**: 86 · **已关闭 issue**: 101 · **开放 issue**: 76 · **提交数**: 12779
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 184 | 37 | 5 | 8 | 86 |
-| last60d | 2026-10-31 | 2 | 283 | 53 | 9 | 17 | 141 |
-| 90d | 2026-10-01 | 5 | 367 | 69 | 13 | 34 | 185 |
-| last180d | 2026-07-03 | 14 | 711 | 82 | 42 | 53 | 302 |
-| 360d | 2026-01-04 | 26 | 1181 | 84 | 101 | 76 | 609 |
-| last720d | 2025-01-09 | 26 | 1334 | 84 | 101 | 76 | 823 |
+| 30d | 2026-12-01 | 2 | 178 | 38 | 5 | 8 | 86 |
+| last60d | 2026-11-01 | 2 | 282 | 55 | 9 | 17 | 141 |
+| 90d | 2026-10-02 | 5 | 367 | 70 | 13 | 34 | 185 |
+| last180d | 2026-07-04 | 14 | 710 | 84 | 42 | 52 | 302 |
+| 360d | 2026-01-05 | 26 | 1181 | 86 | 101 | 76 | 609 |
+| last720d | 2025-01-10 | 26 | 1334 | 86 | 101 | 76 | 821 |
 
 ## Release 资产
 
@@ -79,6 +79,19 @@ x install activemq
 | [apache-activemq-6.4.1-bin.zip.asc](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.zip.asc) | 870 B | `other` |
 | [apache-activemq-6.4.1-bin.zip.sha512](https://github.com/apache/activemq/releases/download/activemq-6.4.1/apache-activemq-6.4.1-bin.zip.sha512) | 160 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/activemq) 上共有 **48** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**44** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `5.19.13` | ⚠️ outdated |
+| Debian 13 | `5.17.6` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.17.6` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `5.17.6` | ⚠️ outdated |
+| Homebrew | `6.4.1` | ✅ latest |
+| Nix unstable | `6.2.4` | ⚠️ outdated |
+
 ## 改进这些数据
 
 activemq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `activemq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +101,4 @@ activemq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:58:32Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T05:59:20Z._
